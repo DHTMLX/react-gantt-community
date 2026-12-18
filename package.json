@@ -1,0 +1,49 @@
+{
+  "name": "@dhtmlx/react-gantt-community",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DHTMLX/react-gantt-community.git"
+  },
+  "version": "10.1.2",
+  "description": "DHTMLX Gantt for React, MIT edition",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/dhtmlxgantt.react.es.js",
+  "types": "dist/dhtmlxgantt.react.es.d.ts",
+  "files": [
+    "dist",
+    "LICENSE.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "dhtmlx-gantt": "10.1.2",
+    "lodash-es": "^4.17.21"
+  },
+  "devDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@typescript-eslint/parser": "^8.8.0",
+    "eslint": "^9.17.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.3",
+    "rollup": "^4.30.0",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2",
+    "vite-plugin-dts": "^4.5.0",
+    "rollup-plugin-dts": "^6.2.1"
+  },
+  "scripts": {
+    "lint": "eslint src test demo",
+    "test": "vitest run",
+    "build": "vite build && rollup -c rollup.config.js",
+    "typecheck": "tsc -p tsconfig.consumer.json",
+    "build:demo": "vite build --config demo/vite.config.js",
+    "start": "vite --config demo/vite.config.js"
+  }
+}
